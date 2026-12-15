@@ -47,3 +47,6 @@ allure-report/
 
 # Windows files
 Thumbs.db
+
+# Allure installation
+.allure/

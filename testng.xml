@@ -1,0 +1,18 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Ndosi API Automation Suite"
+       parallel="false">
+
+    <test name="Complete API Workflow">
+
+        <classes>
+            <class name="test.UserRegistrationTest"/>
+            <class name="test.AdminLoginTest"/>
+            <class name="test.UserApprovalTest"/>
+            <class name="test.PromoteAdminTest"/>
+            <class name="test.NewUserLoginTest"/>
+        </classes>
+
+    </test>
+</suite>
